@@ -4,12 +4,12 @@ My name is Jameel, I am developer.
 
 ### Skills
 ##### Dev
-[![My Dev Skills](https://skillicons.dev/icons?i=rust,cs,java,dart,postgres,firebase,dotnet,flutter,spring)](https://skillicons.dev)   
+[![My Dev Skills](https://skillicons.dev/icons?i=rust,cs,java,dart,postgres,firebase,dotnet,flutter,spring,go)](https://skillicons.dev)   
 ##### Admin
 [![My Linux Skills](https://skillicons.dev/icons?i=arch,linux,bash,git,github,gitlab)](https://skillicons.dev)   
 
 ### Contact
-[Jameelhsawafta@gmail.com](mailto:jameelhsawafta@gmail.com)
+[jameelhsawafta@gmail.com](mailto:jameelhsawafta@gmail.com)
 
 
 <a href="https://www.linkedin.com/in/jameelsawafta">
